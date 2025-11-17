@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trường THPT Kinh Môn</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Comfortaa', cursive;
+    }
+
+    body{
+      background: linear-gradient(135deg, #ffe6ef, #ffd8e5);
+      color:#4a1a2a;
+      line-height:1.6;
+    }
+
+    header{
+      background: rgba(255,160,180,0.9);
+      padding:20px 40px;
+      color:white;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    header img{
+      width:55px;
+      height:55px;
+      border-radius:50%;
+      object-fit:cover;
+      background:white;
+      padding:5px;
+    }
+
+    nav a{
+      margin-left:25px;
+      color:white;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#fffde8;
+      transform:scale(1.05);
+    }
+
+    /* HERO */
+    .hero{
+      height:60vh;
+      background:url('https://i.postimg.cc/pdY8n6Gc/3.jpg') center/cover no-repeat;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      position:relative;
+    }
+
+    .hero h1{
+      font-size:3rem;
+      text-shadow:0 2px 8px rgba(0,0,0,0.4);
+      font-weight:700;
+      max-width:900px;
+    }
+
+    /* SECTION */
+    .section{
+      padding:60px 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .section h2{
+      text-align:center;
+      color:#ff6f91;
+      font-size:2.2rem;
+      font-weight:700;
+      margin-bottom:30px;
+    }
+
+    .section p{
+      text-align:center;
+      font-size:1.1rem;
+      max-width:900px;
+      margin:auto;
+    }
+
+    /* CARDS */
+    .cards{
+      margin-top:40px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+    }
+
+    .card{
+      flex:1 1 280px;
+      background:linear-gradient(135deg,#ffeef3,#ffd9e2);
+      padding:25px;
+      border-radius:22px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+      text-align:center;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 15px 25px rgba(0,0,0,0.15);
+    }
+
+    /* GALLERY */
+    .gallery{
+      margin-top:40px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+      gap:20px;
+    }
+
+    .gallery img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.12);
+    }
+
+    /* CONTACT */
+    .contact{
+      max-width:600px;
+      margin:auto;
+      background:#fff0f5;
+      padding:40px;
+      border-radius:22px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .contact input, .contact textarea{
+      width:100%;
+      border-radius:12px;
+      border:1px solid #ffc1cc;
+      padding:12px;
+      margin-bottom:20px;
+      font-size:1rem;
+    }
+
+    .contact button{
+      background:#ff6f91;
+      color:white;
+      padding:12px 25px;
+      border:none;
+      border-radius:12px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .contact button:hover{
+      transform:scale(1.05);
+      background:#ff89ac;
+    }
+
+    footer{
+      text-align:center;
+      padding:25px;
+      background:linear-gradient(135deg,#ffc4d2,#ffddea);
+      font-weight:600;
+      color:#4a1a2a;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1 style="display:flex;align-items:center;gap:10px;">
+    <img src="https://i.postimg.cc/XvMc5FVB/2.jpg">
+    THPT Kinh Môn
+  </h1>
+
+  <nav>
+    <a href="#about">Giới thiệu</a>
+    <a href="#strengths">Điểm nổi bật</a>
+    <a href="#gallery">Hình ảnh</a>
+    <a href="#contact">Liên hệ</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Trường THPT Kinh Môn<br>Nơi chắp cánh tri thức – Dẫn bước tương lai</h1>
+</section>
+
+
+<section id="about" class="section">
+  <h2>Giới Thiệu</h2>
+  <p>
+    THPT Kinh Môn là một trong những ngôi trường có truyền thống học tập & rèn luyện hàng đầu huyện Kinh Môn.
+    Với môi trường thân thiện – hiện đại – giàu tính nhân văn, nhà trường luôn hướng tới sự phát triển toàn diện
+    cho học sinh về kiến thức, kỹ năng và nhân cách.
+  </p>
+</section>
+
+
+<section id="strengths" class="section">
+  <h2>Vì Sao Chọn THPT Kinh Môn?</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>✨ Chất lượng giáo dục uy tín</h3>
+      <p>Đội ngũ giáo viên giỏi chuyên môn – tâm huyết – giàu kinh nghiệm.
+      Tỉ lệ đỗ đại học hằng năm luôn cao và ổn định.</p>
+    </div>
+
+    <div class="card">
+      <h3>🏫 Cơ sở vật chất hiện đại</h3>
+      <p>Phòng học khang trang, đầy đủ thiết bị; khu thí nghiệm – thư viện – sân thể thao đạt chuẩn quốc gia.</p>
+    </div>
+
+    <div class="card">
+      <h3>🎯 Hoạt động ngoại khóa phong phú</h3>
+      <p>Nhiều CLB học thuật – nghệ thuật – thể thao; các hoạt động trải nghiệm – hướng nghiệp thường xuyên.</p>
+    </div>
+
+    <div class="card">
+      <h3>🤝 Môi trường thân thiện</h3>
+      <p>Tôn trọng sự khác biệt, thúc đẩy sáng tạo và tinh thần trách nhiệm trong cộng đồng học sinh.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="gallery" class="section">
+  <h2>Hình Ảnh Nhà Trường</h2>
+
+  <div class="gallery">
+    <img src="https://i.postimg.cc/pdY8n6Gc/3.jpg">
+    <img src="https://i.postimg.cc/hj79t1zN/3.jpg">
+    <img src="https://i.postimg.cc/MGT5qxKH/345.jpg">
+    <img src="https://i.postimg.cc/ZY3cTwZ2/123.jpg">
+    <img src="https://i.postimg.cc/B6DK0Zkk/5.jpg">
+    <img src="https://i.postimg.cc/gkxGXLtF/111.jpg">
+  </div>
+</section>
+
+
+<section class="section">
+  <h2>Sứ Mệnh & Tầm Nhìn</h2>
+  <p><strong>🎓 Sứ mệnh:</strong> Mang đến nền giáo dục chất lượng cao, đào tạo công dân tự tin – năng động – sáng tạo.</p>
+  <p><strong>🌈 Tầm nhìn:</strong> Trở thành một trong những trường THPT tiêu biểu của tỉnh với chất lượng đào tạo hàng đầu.</p>
+</section>
+
+
+<section id="contact" class="section">
+  <h2>Liên Hệ</h2>
+
+  <form class="contact">
+    <input type="text" placeholder="Họ và tên" required>
+    <input type="email" placeholder="Email" required>
+    <textarea rows="5" placeholder="Tin nhắn..." required></textarea>
+    <button>Gửi</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 Trường THPT Kinh Môn — Nơi chắp cánh tri thức.
+</footer>
+
+</body>
+</html>
